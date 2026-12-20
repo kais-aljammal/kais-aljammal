@@ -33,12 +33,12 @@ Co-founder of **[Interviewlary](https://interviewlary.com)** — an AI interview
 <a href="https://www.instagram.com/kaiss.tech/">@kaiss.tech</a></p>
 
 <p><strong>OPEN SOURCE</strong><br /><br />
-<code>002</code> <a href="https://github.com/kais-aljammal/web-dev-skills">Web Dev Skills</a><br />
-<code>003</code> <a href="https://github.com/kais-aljammal/SoftFex-AI">SoftFex AI</a><br />
-<code>004</code> <a href="https://github.com/kais-aljammal/tokenscache">TokensCache</a><br />
-<code>005</code> <a href="https://github.com/kais-aljammal/reliability-guard">Reliability Guard</a><br />
-<code>006</code> <a href="https://github.com/kais-aljammal/kais-arcade">Kais Arcade</a><br />
-<code>007</code> <a href="https://github.com/kais-aljammal/SafeLock-PIC16F877A">SafeLock PIC16F877A</a></p>
+<a href="https://github.com/kais-aljammal/web-dev-skills">Web Dev Skills</a><br />
+<a href="https://github.com/kais-aljammal/SoftFex-AI">SoftFex AI</a><br />
+<a href="https://github.com/kais-aljammal/tokenscache">TokensCache</a><br />
+<a href="https://github.com/kais-aljammal/reliability-guard">Reliability Guard</a><br />
+<a href="https://github.com/kais-aljammal/kais-arcade">Kais Arcade</a><br />
+<a href="https://github.com/kais-aljammal/SafeLock-PIC16F877A">SafeLock PIC16F877A</a></p>
 
     </td>
   </tr>
@@ -62,5 +62,5 @@ Co-founder of **[Interviewlary](https://interviewlary.com)** — an AI interview
 ---
 
 <p align="center">
-  <sub>N° MMXXVI / 001 &nbsp;·&nbsp; COMPUTER ENGINEERING &nbsp;·&nbsp; AI SYSTEMS &nbsp;·&nbsp; ISTANBUL &nbsp;·&nbsp; <a href="https://kais.live">KAIS.LIVE &gt;</a></sub>
+  <sub>COMPUTER ENGINEERING &nbsp;·&nbsp; AI SYSTEMS &nbsp;·&nbsp; ISTANBUL &nbsp;·&nbsp; <a href="https://kais.live">KAIS.LIVE &gt;</a></sub>
 </p>
